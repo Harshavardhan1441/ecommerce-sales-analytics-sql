@@ -13,3 +13,6 @@ Built with Python, SQL (SQLite) and Streamlit.
 
 ## Data
 Brazilian E-Commerce Public Dataset by Olist (Kaggle), CC BY-NC-SA 4.0
+
+## Live demo
+https://harsha-ecommerce-analytics.streamlit.app
